@@ -13,6 +13,7 @@ open_new_tab("https://www.accuweather.com/en/us/wilmington/19801/air-quality-ind
 
 # SW
 open_new_tab("https://news.ycombinator.com/")
+open_new_tab("https://news.ycombinator.com/pool")  # https://news.ycombinator.com/item?id=51009221
 open_new_tab("https://www.youtube.com")
 open_new_tab("https://www.youtube.com/feed/subscriptions")
 
